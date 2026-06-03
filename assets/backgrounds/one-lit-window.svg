@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#050611"/>
+      <stop offset="0.62" stop-color="#070a12"/>
+      <stop offset="1" stop-color="#020203"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <rect x="300" y="95" width="1000" height="860" fill="#07080d"/>
+  <rect x="300" y="95" width="1000" height="860" fill="#000000" opacity="0.26"/>
+  <g stroke="#1e2430" stroke-width="3" opacity="0.58">
+    <path d="M410 95 V955"/><path d="M520 95 V955"/><path d="M630 95 V955"/><path d="M740 95 V955"/>
+    <path d="M850 95 V955"/><path d="M960 95 V955"/><path d="M1070 95 V955"/><path d="M1180 95 V955"/>
+    <path d="M300 205 H1300"/><path d="M300 315 H1300"/><path d="M300 425 H1300"/><path d="M300 535 H1300"/>
+    <path d="M300 645 H1300"/><path d="M300 755 H1300"/><path d="M300 865 H1300"/>
+  </g>
+  <g fill="#10141b" opacity="0.96">
+    <rect x="338" y="140" width="64" height="58"/><rect x="452" y="140" width="64" height="58"/><rect x="566" y="140" width="64" height="58"/>
+    <rect x="680" y="140" width="64" height="58"/><rect x="794" y="140" width="64" height="58"/><rect x="908" y="140" width="64" height="58"/>
+    <rect x="1022" y="140" width="64" height="58"/><rect x="1136" y="140" width="64" height="58"/>
+    <rect x="338" y="250" width="64" height="58"/><rect x="452" y="250" width="64" height="58"/><rect x="566" y="250" width="64" height="58"/>
+    <rect x="680" y="250" width="64" height="58"/><rect x="794" y="250" width="64" height="58"/><rect x="908" y="250" width="64" height="58"/>
+    <rect x="1022" y="250" width="64" height="58"/><rect x="1136" y="250" width="64" height="58"/>
+    <rect x="338" y="360" width="64" height="58"/><rect x="452" y="360" width="64" height="58"/><rect x="566" y="360" width="64" height="58"/>
+    <rect x="680" y="360" width="64" height="58"/><rect x="794" y="360" width="64" height="58"/><rect x="908" y="360" width="64" height="58"/>
+    <rect x="1022" y="360" width="64" height="58"/><rect x="1136" y="360" width="64" height="58"/>
+    <rect x="338" y="470" width="64" height="58"/><rect x="452" y="470" width="64" height="58"/><rect x="566" y="470" width="64" height="58"/>
+    <rect x="680" y="470" width="64" height="58"/><rect x="794" y="470" width="64" height="58"/><rect x="908" y="470" width="64" height="58"/>
+    <rect x="1022" y="470" width="64" height="58"/><rect x="1136" y="470" width="64" height="58"/>
+    <rect x="338" y="580" width="64" height="58"/><rect x="452" y="580" width="64" height="58"/><rect x="566" y="580" width="64" height="58"/>
+    <rect x="680" y="580" width="64" height="58"/><rect x="908" y="580" width="64" height="58"/><rect x="1022" y="580" width="64" height="58"/>
+    <rect x="1136" y="580" width="64" height="58"/>
+  </g>
+  <rect x="794" y="580" width="64" height="58" fill="#c8a15c" opacity="0.82" filter="url(#glow)"/>
+  <rect x="794" y="580" width="64" height="58" fill="#d2aa63" opacity="0.86"/>
+  <path d="M826 580 V638 M794 609 H858" stroke="#70542d" stroke-width="2" opacity="0.45"/>
+  <rect x="0" y="820" width="1600" height="180" fill="#000000" opacity="0.42"/>
+  <rect width="1600" height="1000" fill="#000000" opacity="0.16"/>
+</svg>

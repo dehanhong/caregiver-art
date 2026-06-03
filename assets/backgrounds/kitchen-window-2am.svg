@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="room" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#030407"/>
+      <stop offset="1" stop-color="#090805"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.48" r="0.42">
+      <stop offset="0" stop-color="#c9a462" stop-opacity="0.34"/>
+      <stop offset="0.46" stop-color="#4c3921" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#room)"/>
+  <rect width="1600" height="1000" fill="url(#lamp)"/>
+  <rect x="480" y="152" width="640" height="520" rx="3" fill="#05070c"/>
+  <rect x="512" y="184" width="576" height="456" fill="#07101c"/>
+  <path d="M800 184 V640 M512 412 H1088" stroke="#111823" stroke-width="12"/>
+  <g fill="#d9d3bd" opacity="0.55">
+    <circle cx="584" cy="238" r="1.2"/><circle cx="706" cy="288" r="1.1"/><circle cx="934" cy="244" r="1.3"/>
+    <circle cx="1038" cy="344" r="1.1"/><circle cx="842" cy="518" r="1.2"/>
+  </g>
+  <rect x="392" y="672" width="816" height="54" fill="#090908"/>
+  <rect x="0" y="725" width="1600" height="275" fill="#030303"/>
+  <rect x="590" y="704" width="115" height="78" rx="10" fill="#0d0b08"/>
+  <rect x="720" y="690" width="58" height="90" rx="8" fill="#0c0b08"/>
+  <path d="M972 705 C1044 718 1070 760 1040 806 C1008 854 918 826 936 770 C948 732 926 716 972 705 Z" fill="#0b0a08"/>
+  <rect width="1600" height="1000" fill="#000" opacity="0.2"/>
+</svg>

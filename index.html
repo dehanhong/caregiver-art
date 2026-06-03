@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2AM: Voices from the Invisible Hours</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell" id="appShell">
+    <section class="stage" aria-label="Interactive caregiver quote collage">
+      <canvas id="nightCanvas" aria-hidden="true"></canvas>
+      <div class="ambient-layer" data-scene="house"></div>
+
+      <header class="art-title">
+        <p>Humanizing Family Caregivers</p>
+        <h1>2AM</h1>
+        <span>Voices from the Invisible Hours</span>
+      </header>
+
+      <article class="corner-note" aria-label="Project note">
+        <p class="kicker">Project Note</p>
+        <strong>2AM: Voices from the Invisible Hours</strong>
+        <span>
+          Caregiver thoughts drift through darkness, asking us to stop, listen,
+          and witness those who are always present, yet rarely seen.
+        </span>
+      </article>
+
+      <button id="togglePanel" class="panel-toggle" type="button" aria-expanded="true" aria-controls="controlPanel">
+        Hide controls
+      </button>
+
+      <button id="quickAddToggle" class="quick-add-toggle" type="button" aria-expanded="false" aria-controls="quickAddPanel">
+        Add caregiver voice
+      </button>
+
+      <section id="quickAddPanel" class="quick-add-panel" aria-label="Add caregiver voice">
+        <label for="quoteInput">Add a caregiver thought</label>
+        <textarea id="quoteInput" rows="3" placeholder="Type a thought that might appear at 2:00 a.m."></textarea>
+        <button id="addQuote" type="button">Add to clouds</button>
+      </section>
+
+      <section id="bubbleField" class="bubble-field" aria-live="polite"></section>
+    </section>
+
+    <aside id="controlPanel" class="control-panel" aria-label="Artwork controls">
+      <div>
+        <p class="kicker">Project Note</p>
+        <h2>2AM: Voices from the Invisible Hours</h2>
+        <p>
+          2 AM is an immersive digital artwork surfacing the hidden inner lives
+          of family caregivers. Against a nocturnal soundscape of nature, speech
+          bubbles drift through darkness - each carrying an unheard thought from
+          someone who gives everything, invisibly. We celebrate those who heal.
+          We rarely acknowledge those who hold them. 2 AM asks us to stop,
+          listen, and witness those who are always present, yet rarely seen.
+        </p>
+      </div>
+
+      <div class="control-group">
+        <label for="sceneSelect">Background</label>
+        <select id="sceneSelect">
+          <option value="house">Distant house under stars</option>
+          <option value="apartment">One lit apartment window</option>
+          <option value="shore">Dark shoreline before dawn</option>
+          <option value="suburban">One lit suburban house</option>
+          <option value="foggySuburban">Foggy suburban street</option>
+          <option value="hospital">Hospital-adjacent night street</option>
+          <option value="window">Kitchen window at 2 AM</option>
+        </select>
+      </div>
+
+      <div class="control-grid">
+        <button id="whisperAll" type="button">Start voices</button>
+        <button id="stopWhispers" type="button">Stop</button>
+        <button id="testSound" type="button">Test sound output</button>
+      </div>
+
+      <div class="control-group">
+        <label for="elevenKey">ElevenLabs API key</label>
+        <input id="elevenKey" type="password" placeholder="Paste your key for this browser session">
+        <button id="loadElevenVoices" type="button">Load solemn narration voices</button>
+        <p id="voiceStatus" class="status-text">No ElevenLabs key loaded yet.</p>
+      </div>
+
+      <div class="control-group">
+        <label for="voiceSelect">ElevenLabs voice / personality</label>
+        <select id="voiceSelect"></select>
+        <button id="testVoice" type="button">Test selected voice</button>
+        <audio id="voicePlayer" class="voice-player" controls></audio>
+      </div>
+
+      <div class="control-group">
+        <label for="voiceVolume">Voice volume <span id="voiceVolumeValue">72%</span></label>
+        <input id="voiceVolume" type="range" min="0" max="100" value="72">
+      </div>
+
+      <div class="control-group">
+        <button id="openQuickAdd" type="button">Open caregiver voice input</button>
+      </div>
+
+      <div class="spotify-box">
+        <div class="spotify-head">
+          <p class="kicker">Sound Bed</p>
+          <a id="spotifyLink" href="https://open.spotify.com/playlist/7zLWufOffnIgob0OlDTRNX" target="_blank" rel="noreferrer">Open Spotify</a>
+        </div>
+        <iframe
+          id="spotifyFrame"
+          title="Spotify nature sounds playlist"
+          src="https://open.spotify.com/embed/playlist/7zLWufOffnIgob0OlDTRNX"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy">
+        </iframe>
+        <label for="playlistInput">Use another Spotify playlist URL</label>
+        <div class="playlist-row">
+          <input id="playlistInput" type="url" placeholder="https://open.spotify.com/playlist/...">
+          <button id="setPlaylist" type="button">Set</button>
+        </div>
+        <p class="status-text">
+          Spotify volume is controlled inside Spotify or your system sound mixer;
+          voice volume is separate above.
+        </p>
+      </div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
